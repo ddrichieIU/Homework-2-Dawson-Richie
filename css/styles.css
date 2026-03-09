@@ -1,0 +1,149 @@
+/* General Styles */
+
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f4f4f4;
+}
+
+section {
+  padding: 40px;
+}
+
+/* Header Section */
+
+#header {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  background: #333;
+  color: white;
+  padding: 20px;
+  animation: fadein 1s;
+}
+
+/* Navigation Links */
+
+#header nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+/* Hover Effect - Navigation */
+
+#header nav a:hover {
+  text-decoration: underline;
+}
+
+/* About Section */
+
+.about-container > img {
+  width: 200px;
+  display: block;
+  margin-bottom: 15px;
+}
+
+/* Projects Section */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.project-card {
+  background: white;
+  padding: 10px;
+}
+
+/* Hover Effect - Project Cards */
+
+.project-card:hover {
+  transform: scale(1.05);
+}
+
+/* Skills Section */
+
+#skills ul {
+  list-style: none;
+  padding: 0;
+}
+
+#skills li {
+  background: white;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+/* Hover Effect - Skills */
+
+#skills li:hover {
+  background: #ddd;
+}
+
+/* Contact Form Section */
+
+form {
+  max-width: 400px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+}
+
+/* Focus Effect - Inputs */
+
+input:focus,
+textarea:focus {
+  border-color: blue;
+  outline: none;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Hover Effect - Submit Button */
+
+button:hover {
+  background: #333;
+  color: white;
+}
+
+/* Animation */
+
+@keyframes fadein {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Media Query - Tablet */
+
+@media (max-width: 900px) {
+  .project-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Media Query - Mobile */
+
+@media (max-width: 600px) {
+  #header {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+}
